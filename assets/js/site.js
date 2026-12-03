@@ -16,16 +16,23 @@ document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new D
 // Quando os links estiverem prontos, cole-os aqui. Os botões só aparecem no site
 // quando o link correspondente estiver preenchido.
 const PAY_LINKS = {
-  "inscricao": "",   // Inscrição 200€
-  "grupo": "",       // Formação em grupo · Iniciantes
-  "individual": "",  // Formação individual · Iniciantes
-  "masterclass": "", // Masterclass Profissionais
-  "bl-grupo": "",       // Beauty Lips · grupo
-  "bl-individual": "",  // Beauty Lips · individual
-  "bl-masterclass": "", // Beauty Lips · masterclass
-  "pg-grupo": "",       // Método Pigment · grupo
-  "pg-vip": "",         // Método Pigment · VIP
-  "sinal": "",       // Sinal para marcação de tratamento (opcional)
+  // Formações Natural Brows / Beauty Lips
+  "inscricao": "https://buy.stripe.com/7sYbIUgNgdBY3o3gNmaVa04",      // Inscrição 200€ (NB / BL)
+  "grupo": "https://buy.stripe.com/3cI14g68C1Tg3o3gNmaVa06",          // NB grupo · restante 1.090€
+  "individual": "https://buy.stripe.com/dRmcMY8gKapM3o38gQaVa05",     // NB individual · restante 1.390€
+  "masterclass": "",                                                   // NB masterclass 600€ (sem link)
+  "bl-grupo": "https://buy.stripe.com/3cI14g68C1Tg3o3gNmaVa06",       // BL grupo · restante 1.090€
+  "bl-individual": "https://buy.stripe.com/dRmcMY8gKapM3o38gQaVa05",  // BL individual · restante 1.390€
+  "bl-masterclass": "",                                                // BL masterclass 850€ (sem link)
+  // Formação Método Pigment
+  "pg-grupo": "https://buy.stripe.com/3cI4gsdB4cxU9Mr54EaVa03",       // Pigment 590€
+  "pg-vip": "https://buy.stripe.com/3cI4gsdB4cxU9Mr54EaVa03",         // Pigment VIP 590€ (mesmo link)
+  "pg-inscricao": "",                                                  // Pigment inscrição (sem link)
+  // Tratamentos
+  "tr-sessao": "https://buy.stripe.com/dRmbIUeF87dAbUz68IaVa01",      // 1ª sessão 290€ (NB, BL, Shadow Eyes)
+  "tr-artebrows": "https://buy.stripe.com/aFa14g2Wq8hEgaP9kUaVa02",   // ArteBrows 1ª sessão 350€
+  "tr-pack": "https://buy.stripe.com/6oU9AMdB4apMe2H54EaVa00",        // Pack da Bonita 555€
+  "sinal": "",
 };
 document.querySelectorAll("[data-pay]").forEach((a) => {
   const url = PAY_LINKS[a.getAttribute("data-pay")];
