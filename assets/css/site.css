@@ -327,3 +327,6 @@ body { padding-bottom: 0; }
 .pay-row { text-align: center; margin-top: 28px; }
 .pay-row p { margin: 0 0 12px; color: var(--muted); font-size: .95rem; }
 .pay-row:not(:has(a:not([hidden]))) { display: none; }
+.price .split { margin: 0 0 14px !important; padding: 10px 12px; border-radius: 12px; background: var(--sand); font-size: .85rem !important; color: var(--ink) !important; }
+.price.feature .split { background: rgba(255,255,255,.12); color: #fff !important; }
+.price .split b { font-weight: 600; }
