@@ -321,3 +321,9 @@ body { padding-bottom: 0; }
   .includes .card { padding: 20px 22px; }
   .includes .ico { margin-bottom: 2px; }
 }
+
+/* Botões de pagamento bem visíveis */
+.price.feature .btn.pay { background: #fff; color: var(--olive-dark); }
+.pay-row { text-align: center; margin-top: 28px; }
+.pay-row p { margin: 0 0 12px; color: var(--muted); font-size: .95rem; }
+.pay-row:not(:has(a:not([hidden]))) { display: none; }
