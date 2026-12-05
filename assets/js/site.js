@@ -85,3 +85,13 @@ document.querySelectorAll(".price").forEach((card) => {
   a.href = pay.href; a.target = "_blank"; a.rel = "noopener";
   line.replaceWith(a);
 });
+
+// Botão "Copiar número" (MB WAY)
+document.querySelectorAll("[data-copy]").forEach((b) => {
+  b.addEventListener("click", async () => {
+    const old = b.textContent;
+    try { await navigator.clipboard.writeText(b.getAttribute("data-copy")); b.textContent = "Número copiado ✓"; }
+    catch (e) { b.textContent = "968 202 794"; }
+    setTimeout(() => (b.textContent = old), 2500);
+  });
+});

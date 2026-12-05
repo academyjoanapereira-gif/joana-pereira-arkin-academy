@@ -356,3 +356,16 @@ a.klarna-line.is-link { padding: 10px 12px; border-radius: 12px; border: 1.5px s
 .price .pay-box .klarna-line, .price .pay-box a.klarna-line.is-link { margin: 2px 0 0 !important; padding: 0; border: 0; text-align: center; font-size: .8rem !important; }
 .price > .btn { margin-top: 12px; align-self: stretch; text-align: center; justify-content: center; }
 .price.feature > .btn.ghost { color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.5); border-color: rgba(255,255,255,.5); }
+.mbway { display: inline-block; white-space: nowrap; font-weight: 700; color: #fff; background: #d6001c; border-radius: 6px; padding: 0 7px; font-size: .92em; }
+
+/* Cartão MB WAY */
+.mbway-card { margin-top: 26px; display: grid; grid-template-columns: auto 1fr auto; gap: 18px 22px; align-items: center; padding: 22px 24px; border-radius: var(--radius); background: var(--white); border: 1px solid var(--line); }
+.mbway-logo { background: #d6001c; color: #fff; font-weight: 700; letter-spacing: .02em; border-radius: 10px; padding: 12px 14px; font-size: .95rem; white-space: nowrap; }
+.mbway-info p { margin: 0; }
+.mbway-label { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--beige-dark); }
+.mbway-num { font-family: "Cormorant Garamond", serif; font-size: 2rem; line-height: 1.15; font-weight: 600; color: var(--olive-dark); letter-spacing: .02em; white-space: nowrap; }
+.mbway-help { font-size: .9rem; color: var(--muted); }
+.mbway-actions { display: flex; flex-direction: column; gap: 10px; }
+.mbway-actions .btn { text-align: center; justify-content: center; cursor: pointer; font: inherit; font-weight: 600; font-size: .88rem; }
+@media (max-width: 760px) { .mbway-card { grid-template-columns: auto 1fr; } .mbway-actions { grid-column: 1 / -1; } }
+.mbway, .steps span.mbway { display: inline; background: none; padding: 0; color: var(--olive-dark); font-weight: 700; white-space: nowrap; font-size: inherit; }
