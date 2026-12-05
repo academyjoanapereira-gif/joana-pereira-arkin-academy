@@ -337,3 +337,22 @@ a.klarna-badge { text-decoration: none; }
 a.klarna-badge:hover { filter: brightness(.95); }
 .btn.pay { display: inline-block; text-align: center; line-height: 1.6; }
 a.klarna-line.is-link { padding: 10px 12px; border-radius: 12px; border: 1.5px solid #ffb3c7; line-height: 1.5; margin: -4px 0 14px !important; }
+
+/* Bloco de pagamento em cada preço */
+.price .pay-box { margin-top: auto; padding: 18px; border-radius: 16px; background: var(--sand); display: flex; flex-direction: column; gap: 10px; }
+.price.feature .pay-box { background: rgba(255,255,255,.09); }
+.price .pay-title { margin: 0 !important; font-size: .7rem !important; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--beige-dark) !important; }
+.price.feature .pay-title { color: var(--beige) !important; }
+.pay-steps { list-style: none; margin: 0; padding: 0; font-size: .86rem; }
+.pay-steps li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 7px 0; border-bottom: 1px dashed var(--line); color: var(--muted); }
+.pay-steps li:last-child { border-bottom: 0; }
+.pay-steps b { color: var(--olive-dark); white-space: nowrap; font-weight: 600; }
+.price.feature .pay-steps li { color: #dfe2d4; border-color: rgba(255,255,255,.2); }
+.price.feature .pay-steps b { color: #fff; }
+.price .pay-note { margin: 0 !important; font-size: .86rem !important; }
+.price .pay-box .btn.pay { margin: 0; align-self: stretch; display: block; text-align: center; width: 100%; font-size: .88rem; }
+.price .pay-box .btn.pay.alt { background: transparent; color: var(--olive-dark); box-shadow: inset 0 0 0 1.5px var(--olive); }
+.price.feature .pay-box .btn.pay.alt { color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.6); }
+.price .pay-box .klarna-line, .price .pay-box a.klarna-line.is-link { margin: 2px 0 0 !important; padding: 0; border: 0; text-align: center; font-size: .8rem !important; }
+.price > .btn { margin-top: 12px; align-self: stretch; text-align: center; justify-content: center; }
+.price.feature > .btn.ghost { color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.5); border-color: rgba(255,255,255,.5); }

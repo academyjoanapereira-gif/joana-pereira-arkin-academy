@@ -75,12 +75,13 @@ document.querySelectorAll("[data-pay]").forEach((a) => {
 
 // Linha "Ou em 3x sem juros com Klarna" de cada preço: clicável, vai direto ao pagamento desse preço.
 document.querySelectorAll(".price").forEach((card) => {
-  const pay = card.querySelector("a[data-pay]:not([hidden])");
+  const pays = card.querySelectorAll("a[data-pay]:not([hidden])");
+  const pay = pays[pays.length - 1];
   const line = card.querySelector(".klarna-line");
   if (!pay || !line) return;
   const a = document.createElement("a");
   a.className = line.className + " is-link";
-  a.innerHTML = 'Esta formação também pode ser paga com <span class="kl-pill">Klarna</span>, em 3x sem juros. <u>Carregue aqui</u> →';
+  a.innerHTML = 'Também pode pagar com <span class="kl-pill">Klarna</span> em 3x sem juros. <u>Carregue aqui</u> →';
   a.href = pay.href; a.target = "_blank"; a.rel = "noopener";
   line.replaceWith(a);
 });
