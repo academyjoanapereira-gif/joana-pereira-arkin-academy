@@ -330,3 +330,10 @@ body { padding-bottom: 0; }
 .price .split { margin: 0 0 14px !important; padding: 10px 12px; border-radius: 12px; background: var(--sand); font-size: .85rem !important; color: var(--ink) !important; }
 .price.feature .split { background: rgba(255,255,255,.12); color: #fff !important; }
 .price .split b { font-weight: 600; }
+.kl-pill { display: inline-block; background: #ffb3c7; color: #17120f; font-weight: 700; border-radius: 6px; padding: 1px 7px; margin: 0 2px; font-size: .9em; line-height: 1.4; }
+a.klarna-line.is-link { display: block; text-decoration: none; }
+a.klarna-line.is-link:hover { text-decoration: underline; }
+a.klarna-badge { text-decoration: none; }
+a.klarna-badge:hover { filter: brightness(.95); }
+.btn.pay { display: inline-block; text-align: center; line-height: 1.6; }
+a.klarna-line.is-link { padding: 10px 12px; border-radius: 12px; border: 1.5px solid #ffb3c7; line-height: 1.5; margin: -4px 0 14px !important; }
