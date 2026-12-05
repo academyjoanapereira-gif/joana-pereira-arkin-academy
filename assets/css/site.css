@@ -314,3 +314,10 @@ body { padding-bottom: 0; }
 .pack .amount { font-family: "Cormorant Garamond", serif; font-size: 2.4rem; font-weight: 600; color: var(--olive-dark); margin: 0 8px 0 0; font-variant-numeric: lining-nums; }
 
 .card .price-line + .btn { margin-top: 0; }
+
+/* Telemóvel: cartões "A formação inclui" mais compactos */
+@media (max-width: 719px) {
+  .includes { gap: 12px; }
+  .includes .card { padding: 20px 22px; }
+  .includes .ico { margin-bottom: 2px; }
+}
