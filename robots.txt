@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://academyjoanapereira-gif.github.io/joana-pereira-arkin-academy/sitemap.xml
