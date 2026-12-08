@@ -369,3 +369,5 @@ a.klarna-line.is-link { padding: 10px 12px; border-radius: 12px; border: 1.5px s
 .mbway-actions .btn { text-align: center; justify-content: center; cursor: pointer; font: inherit; font-weight: 600; font-size: .88rem; }
 @media (max-width: 760px) { .mbway-card { grid-template-columns: auto 1fr; } .mbway-actions { grid-column: 1 / -1; } }
 .mbway, .steps span.mbway { display: inline; background: none; padding: 0; color: var(--olive-dark); font-weight: 700; white-space: nowrap; font-size: inherit; }
+.review-cta { margin-top: 28px; text-align: center; }
+.small-note a { color: var(--olive-dark); font-weight: 600; }
