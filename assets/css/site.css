@@ -372,12 +372,12 @@ a.klarna-line.is-link { padding: 10px 12px; border-radius: 12px; border: 1.5px s
 .review-cta { margin-top: 28px; text-align: center; }
 .small-note a { color: var(--olive-dark); font-weight: 600; }
 
-/* Kit da formação: dermógrafo + foto do kit */
-.kit-showcase { display: grid; gap: 22px; margin-top: 32px; align-items: center; background: var(--sand); border-radius: var(--radius); padding: 22px; }
-@media (min-width: 760px) { .kit-showcase { grid-template-columns: 220px 1fr; gap: 32px; padding: 28px; } }
+/* Kit da formação: cartão do kit com dermógrafo e foto */
+.includes .kit-card { grid-column: 1 / -1; display: grid; gap: 20px; align-items: center; }
+@media (min-width: 860px) { .includes .kit-card { grid-template-columns: 1fr 160px 1.6fr; gap: 28px; } }
+.kit-highlight { margin-top: 14px !important; padding: 12px 14px; border-radius: 12px; background: var(--sand); color: var(--olive-dark) !important; font-weight: 600; }
 .kit-device { margin: 0; justify-self: center; }
-.kit-device img { width: 100%; max-width: 220px; border-radius: 18px; }
-@media (max-width: 759px) { .kit-device img { max-width: 170px; } }
-.kit-text h3 { margin-bottom: 18px; }
-.kit-photo { margin: 0; border-radius: 18px; overflow: hidden; }
+.kit-device img { width: 100%; max-width: 160px; border-radius: 16px; }
+@media (max-width: 859px) { .kit-device img { max-width: 140px; } }
+.kit-photo { margin: 0; border-radius: 16px; overflow: hidden; }
 .kit-photo img { width: 100%; }
