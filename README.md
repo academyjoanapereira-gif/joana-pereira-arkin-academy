@@ -2,7 +2,7 @@
 
 Site da Joana Pereira ArtSkin Clinic & Academy, em Portimão.
 
-**Online:** https://academyjoanapereira-gif.github.io/joana-pereira-arkin-academy/
+**Online:** https://joanapereira.pt/
 
 ## Páginas
 - `index.html` — Início
