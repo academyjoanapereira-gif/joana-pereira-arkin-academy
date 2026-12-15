@@ -4,7 +4,7 @@ Para mudar de endereço (ex.: quando joanapereira.pt estiver ativo), altere BASE
 """
 import json, re, datetime
 
-BASE = "https://academyjoanapereira-gif.github.io/joana-pereira-arkin-academy/"
+BASE = "https://joanapereira.pt/"
 NAME = "Joana Pereira ArtSkin Clinic"
 ACADEMY = "Joana Pereira Academy"
 PHONE = "+351968202794"
