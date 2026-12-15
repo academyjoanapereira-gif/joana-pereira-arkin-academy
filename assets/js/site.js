@@ -20,10 +20,10 @@ const PAY_LINKS = {
   "inscricao": "https://buy.stripe.com/7sYbIUgNgdBY3o3gNmaVa04",      // Inscrição 200€ (NB / BL)
   "grupo": "https://buy.stripe.com/3cI14g68C1Tg3o3gNmaVa06",          // NB grupo · restante 1.090€
   "individual": "https://buy.stripe.com/dRmcMY8gKapM3o38gQaVa05",     // NB individual · restante 1.390€
-  "masterclass": "",                                                   // NB masterclass 600€ (sem link)
+  "masterclass": "https://buy.stripe.com/3cI14gdB4btQ6Af40AaVa07",     // NB masterclass 600€
   "bl-grupo": "https://buy.stripe.com/3cI14g68C1Tg3o3gNmaVa06",       // BL grupo · restante 1.090€
   "bl-individual": "https://buy.stripe.com/dRmcMY8gKapM3o38gQaVa05",  // BL individual · restante 1.390€
-  "bl-masterclass": "",                                                // BL masterclass 850€ (sem link)
+  "bl-masterclass": "https://buy.stripe.com/00waEQ8gK69w3o3aoYaVa08",  // BL masterclass 850€
   // Formação Método Pigment
   "pg-grupo": "https://buy.stripe.com/3cI4gsdB4cxU9Mr54EaVa03",       // Pigment 590€
   "pg-vip": "https://buy.stripe.com/3cI4gsdB4cxU9Mr54EaVa03",         // Pigment VIP 590€ (mesmo link)
